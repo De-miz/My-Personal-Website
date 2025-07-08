@@ -1,0 +1,39 @@
+body {
+    background-color: #01161E;
+    color: white;
+}
+#root {
+    max-width: 1280px;
+    padding: 20px;
+}
+.main {
+    position: relative;
+}
+
+/* Navigation Side Bar */
+.nav-side-bar {
+    position: fixed;
+    display: flex;
+    align-items: center;
+    left: 0;
+    top: 0;
+    height: 100vh;
+}
+.nav-side-bar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.nav-side-bar li {
+    font-size: 1.5rem;
+    padding: 12px 15px;
+    margin-bottom: 3px;
+}
+.nav-side-bar li span{
+    margin-left: 15px;
+}
+.tab-selected:hover {
+    background-color: #AEC3B0;
+    border-radius: 12px;
+    color: black;
+}
