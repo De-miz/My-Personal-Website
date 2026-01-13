@@ -1,0 +1,26 @@
+
+.intro-sec {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    padding: 0 50px;
+}
+.profile-img-container {
+    min-width: 30%;
+    max-width: 400px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.profile-img-container img {
+    width: 100%;
+}
+.profile-desc-sec h1 {
+    margin: 0;
+}
+.roles {
+    font-size: 2rem;
+    color: #BABABA;
+}
+.profile-desc {
+    font-size: 1.5rem;
+}

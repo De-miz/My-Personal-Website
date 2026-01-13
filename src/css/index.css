@@ -6,6 +6,8 @@
     color-scheme: light dark;
     color: rgba(255, 255, 255, 0.87);
     background-color: #242424;
+    --primary-greenish: #AEC3B0;
+    --secondary-greenish: #BABABA;
 
     font-synthesis: none;
     text-rendering: optimizeLegibility;
@@ -52,6 +54,52 @@ button:hover {
 button:focus,
 button:focus-visible {
     outline: 4px auto -webkit-focus-ring-color;
+}
+
+.climate-crisis-400 {
+    font-family: "Climate Crisis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "YEAR" 1979;
+}
+.margin-right-20 {
+    margin-right: 20px;
+}
+.flex-shift-to-right {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+}
+.pointer {
+    cursor: pointer;
+}
+
+/* Buttons */
+.btn1 {
+    font-size: 1.75rem;
+    width: 341px;
+    height: 86px;
+    color: black;
+    background-color: var(--primary-greenish);
+    border-radius: 50px;
+}
+
+/* Quickies */
+
+
+/* Light Mode */
+.light-mode-icon-bg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #000F14;
+    border-radius: 100%;
+    height: 50px;
+    width: 50px;
+    margin: auto;
+    cursor: pointer;
 }
 
 @media (prefers-color-scheme: light) {

@@ -17,12 +17,13 @@ body {
     align-items: center;
     left: 0;
     top: 0;
+    width: 200px;
     height: 100vh;
 }
 .nav-side-bar ul {
+    margin: 0 auto;
     list-style: none;
     padding: 0;
-    margin: 0;
 }
 .nav-side-bar li {
     font-size: 1.5rem;
@@ -36,4 +37,15 @@ body {
     background-color: #AEC3B0;
     border-radius: 12px;
     color: black;
+}
+
+/* Main Content Area */
+.main-content-area {
+    display: flex;
+    background-color: #000F14;
+    border-radius: 50px;
+    min-height: calc(100vh - 100px);
+    margin-left: 200px;
+    width: calc(100vw - 290px);
+    padding: 20px;
 }
